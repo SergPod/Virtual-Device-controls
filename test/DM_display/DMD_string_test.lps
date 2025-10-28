@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="DMD_string_test.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <CursorPos X="23" Y="6"/>
+        <UsageCount Value="26"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="DMD_string_record.pas"/>
+        <IsVisibleTab Value="True"/>
+        <EditorIndex Value="1"/>
+        <UsageCount Value="22"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="tablo_string_format.pas"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="41"/>
+        <CursorPos X="31" Y="84"/>
+        <UsageCount Value="23"/>
+      </Unit>
+      <Unit>
+        <Filename Value="digitalmeter.pas"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="18"/>
+        <CursorPos X="37" Y="23"/>
+        <UsageCount Value="10"/>
+      </Unit>
+      <Unit>
+        <Filename Value="digital_tablo.pas"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="152"/>
+        <CursorPos X="48" Y="43"/>
+        <UsageCount Value="11"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\slide_switch.pas"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="193"/>
+        <CursorPos X="41" Y="202"/>
+        <UsageCount Value="11"/>
+      </Unit>
+      <Unit>
+        <Filename Value="digit_string_record.pas"/>
+        <EditorIndex Value="-1"/>
+        <WindowIndex Value="-1"/>
+        <TopLine Value="-1"/>
+        <CursorPos X="-1" Y="-1"/>
+        <UsageCount Value="20"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\..\DMD_string_record.pas"/>
+        <EditorIndex Value="-1"/>
+        <CursorPos X="21" Y="7"/>
+        <UsageCount Value="11"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\..\dmeter_display.pas"/>
+        <EditorIndex Value="2"/>
+        <CursorPos X="22" Y="21"/>
+        <UsageCount Value="11"/>
+        <Loaded Value="True"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="10">
+      <Position>
+        <Filename Value="DMD_string_test.lpr"/>
+        <Caret Line="29" Column="30" TopLine="15"/>
+      </Position>
+      <Position>
+        <Filename Value="DMD_string_test.lpr"/>
+        <Caret Line="25" Column="3" TopLine="16"/>
+      </Position>
+      <Position>
+        <Filename Value="DMD_string_test.lpr"/>
+        <Caret Line="20" Column="95"/>
+      </Position>
+      <Position>
+        <Filename Value="DMD_string_test.lpr"/>
+        <Caret Line="17" Column="23"/>
+      </Position>
+      <Position>
+        <Filename Value="DMD_string_test.lpr"/>
+        <Caret Line="2" Column="20"/>
+      </Position>
+      <Position>
+        <Filename Value="DMD_string_test.lpr"/>
+        <Caret Line="5" Column="13"/>
+      </Position>
+      <Position>
+        <Filename Value="DMD_string_test.lpr"/>
+        <Caret Line="7" Column="19"/>
+      </Position>
+      <Position>
+        <Filename Value="..\..\dmeter_display.pas"/>
+        <Caret Line="21" Column="33" TopLine="8"/>
+      </Position>
+      <Position>
+        <Filename Value="DMD_string_test.lpr"/>
+        <Caret Line="6" Column="9"/>
+      </Position>
+      <Position>
+        <Filename Value="DMD_string_test.lpr"/>
+        <Caret Line="19" Column="7" TopLine="3"/>
+      </Position>
+      <Position>
+        <Filename Value="DMD_string_test.lpr"/>
+        <Caret Line="6" Column="23"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+  <Debugging>
+    <BreakPoints>
+      <Item>
+        <Kind Value="bpkSource"/>
+        <WatchScope Value="wpsLocal"/>
+        <WatchKind Value="wpkWrite"/>
+        <Source Value="DMD_string_record.pas"/>
+        <Line Value="81"/>
+      </Item>
+    </BreakPoints>
+  </Debugging>
+</CONFIG>

@@ -1,0 +1,3 @@
+TBlinkLamp.png ResourceName='TBlinkLamp' Type='PNG'
+TColorLamp.png ResourceName='TColorLamp' Type='PNG'
+TSlideSwitch.png ResourceName='TSlideSwitch' Type='PNG'

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <Package Version="5">
+    <PathDelim Value="\"/>
+    <Name Value="vdevice"/>
+    <Type Value="RunAndDesignTime"/>
+    <CompilerOptions>
+      <Version Value="11"/>
+      <PathDelim Value="\"/>
+      <SearchPaths>
+        <UnitOutputDirectory Value="lib\$(TargetCPU)-$(TargetOS)"/>
+      </SearchPaths>
+    </CompilerOptions>
+    <Version Minor="3"/>
+    <Files>
+      <Item>
+        <Filename Value="color_lamp.pas"/>
+        <UnitName Value="color_lamp"/>
+      </Item>
+      <Item>
+        <Filename Value="slide_switch.pas"/>
+        <UnitName Value="slide_switch"/>
+      </Item>
+      <Item>
+        <Filename Value="vdevice_reg.pas"/>
+        <HasRegisterProc Value="True"/>
+        <UnitName Value="vdevice_reg"/>
+      </Item>
+      <Item>
+        <Filename Value="blink_lamp.pas"/>
+        <UnitName Value="blink_lamp"/>
+      </Item>
+      <Item>
+        <Filename Value="dm_display.pas"/>
+        <UnitName Value="dm_display"/>
+      </Item>
+      <Item>
+        <Filename Value="vu_meter.pas"/>
+        <UnitName Value="vu_meter"/>
+      </Item>
+    </Files>
+    <RequiredPkgs>
+      <Item>
+        <PackageName Value="LCLBase"/>
+      </Item>
+      <Item>
+        <PackageName Value="FCL"/>
+      </Item>
+    </RequiredPkgs>
+    <UsageOptions>
+      <UnitPath Value="$(PkgOutDir)"/>
+    </UsageOptions>
+    <PublishOptions>
+      <Version Value="2"/>
+      <UseFileFilters Value="True"/>
+    </PublishOptions>
+  </Package>
+</CONFIG>

@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="scale_uvmeter_test.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <IsVisibleTab Value="True"/>
+        <EditorIndex Value="2"/>
+        <CursorPos X="47" Y="27"/>
+        <UsageCount Value="189"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="scale_uvmeter_test_form.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="Form1"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <CursorPos X="5" Y="9"/>
+        <UsageCount Value="189"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="scale_uvmeter.pas"/>
+        <EditorIndex Value="-1"/>
+        <CursorPos Y="247"/>
+        <UsageCount Value="175"/>
+        <Bookmarks Count="4">
+          <Item0 Y="758" Left="1" Top="745" ID="5"/>
+          <Item1 X="6" Y="21" Left="1" Top="12" ID="1"/>
+          <Item2 X="10" Y="74" Left="1" Top="51" ID="2"/>
+          <Item3 X="5" Y="93" Left="1" Top="69" ID="3"/>
+        </Bookmarks>
+      </Unit>
+      <Unit>
+        <Filename Value="sp_graph_misc.pas"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="41"/>
+        <CursorPos X="13" Y="42"/>
+        <UsageCount Value="167"/>
+      </Unit>
+      <Unit>
+        <Filename Value="simple_scale.pas"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="163"/>
+        <UsageCount Value="71"/>
+      </Unit>
+      <Unit>
+        <Filename Value="scale_meter.pas"/>
+        <EditorIndex Value="-1"/>
+        <UsageCount Value="49"/>
+      </Unit>
+      <Unit>
+        <Filename Value="sgr_axis.pas"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="44"/>
+        <CursorPos X="9" Y="214"/>
+        <UsageCount Value="29"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\..\..\sgraph_1_9\sgr_def.pas"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="1811"/>
+        <CursorPos X="78" Y="1674"/>
+        <UsageCount Value="5"/>
+      </Unit>
+      <Unit>
+        <Filename Value="sgr_line.pas"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="55"/>
+        <UsageCount Value="4"/>
+      </Unit>
+      <Unit>
+        <Filename Value="G:\fpc\3.2.2\source\rtl\objpas\math.pp"/>
+        <UnitName Value="Math"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="2318"/>
+        <CursorPos X="63" Y="2344"/>
+        <UsageCount Value="44"/>
+      </Unit>
+      <Unit>
+        <Filename Value="indgnoumeter.pas"/>
+        <UnitName Value="indGnouMeter"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="256"/>
+        <CursorPos Y="273"/>
+        <UsageCount Value="16"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\dmeter_dispaly.pas"/>
+        <EditorIndex Value="-1"/>
+        <CursorPos X="18"/>
+        <UsageCount Value="7"/>
+      </Unit>
+      <Unit>
+        <Filename Value="G:\lcl\graphics.pp"/>
+        <UnitName Value="Graphics"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="1089"/>
+        <CursorPos X="36" Y="1111"/>
+        <UsageCount Value="5"/>
+      </Unit>
+      <Unit>
+        <Filename Value="G:\lcl\controls.pp"/>
+        <UnitName Value="Controls"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="343"/>
+        <UsageCount Value="6"/>
+      </Unit>
+      <Unit>
+        <Filename Value="G:\components\lazutils\graphtype.pp"/>
+        <UnitName Value="GraphType"/>
+        <EditorIndex Value="-1"/>
+        <UsageCount Value="5"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\..\slide_switch.pas"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="89"/>
+        <CursorPos X="36" Y="85"/>
+        <UsageCount Value="14"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\..\color_lamp.pas"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="278"/>
+        <CursorPos X="47" Y="15"/>
+        <UsageCount Value="13"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\..\blink_lamp.pas"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="30"/>
+        <CursorPos X="39" Y="30"/>
+        <UsageCount Value="22"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\..\vdevice_reg.pas"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="16"/>
+        <CursorPos X="57" Y="34"/>
+        <UsageCount Value="22"/>
+      </Unit>
+      <Unit>
+        <Filename Value="G:\lcl\include\control.inc"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="4089"/>
+        <CursorPos X="56" Y="4100"/>
+        <UsageCount Value="7"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\..\scale_uvmeter.pas"/>
+        <EditorIndex Value="-1"/>
+        <CursorPos X="62" Y="10"/>
+        <UsageCount Value="23"/>
+      </Unit>
+      <Unit>
+        <Filename Value="scale_uvmeter_test_form.lfm"/>
+        <EditorIndex Value="-1"/>
+        <CursorPos Y="12"/>
+        <UsageCount Value="7"/>
+        <DefaultSyntaxHighlighter Value="LFM"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\..\..\..\lcl\forms.pp"/>
+        <UnitName Value="Forms"/>
+        <EditorIndex Value="1"/>
+        <CursorPos X="34" Y="320"/>
+        <UsageCount Value="11"/>
+        <Loaded Value="True"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="13">
+      <Position>
+        <Filename Value="scale_uvmeter_test_form.pas"/>
+        <Caret Line="52" Column="15" TopLine="50"/>
+      </Position>
+      <Position>
+        <Filename Value="scale_uvmeter_test_form.pas"/>
+        <Caret Line="67" Column="44" TopLine="51"/>
+      </Position>
+      <Position>
+        <Filename Value="scale_uvmeter_test_form.pas"/>
+        <Caret Line="66" Column="44" TopLine="50"/>
+      </Position>
+      <Position>
+        <Filename Value="scale_uvmeter_test_form.pas"/>
+        <Caret Line="62" Column="65" TopLine="51"/>
+      </Position>
+      <Position>
+        <Filename Value="scale_uvmeter_test_form.pas"/>
+        <Caret Line="63" Column="65" TopLine="52"/>
+      </Position>
+      <Position>
+        <Filename Value="scale_uvmeter_test_form.pas"/>
+        <Caret Line="62" Column="65" TopLine="51"/>
+      </Position>
+      <Position>
+        <Filename Value="scale_uvmeter_test_form.pas"/>
+        <Caret Line="56" Column="47" TopLine="4"/>
+      </Position>
+      <Position>
+        <Filename Value="scale_uvmeter_test_form.pas"/>
+        <Caret Line="55" Column="47" TopLine="24"/>
+      </Position>
+      <Position>
+        <Filename Value="scale_uvmeter_test_form.pas"/>
+        <Caret Line="36" Column="54" TopLine="24"/>
+      </Position>
+      <Position>
+        <Filename Value="scale_uvmeter_test_form.pas"/>
+        <Caret Line="9" Column="3"/>
+      </Position>
+      <Position>
+        <Filename Value="scale_uvmeter_test_form.pas"/>
+        <Caret Line="15" Column="20"/>
+      </Position>
+      <Position>
+        <Filename Value="..\..\..\..\lcl\forms.pp"/>
+        <Caret Line="831" Column="3" TopLine="815"/>
+      </Position>
+      <Position>
+        <Filename Value="..\..\..\..\lcl\forms.pp"/>
+        <Caret Line="307" Column="58" TopLine="292"/>
+      </Position>
+      <Position>
+        <Filename Value="scale_uvmeter_test_form.pas"/>
+        <Caret Line="9" Column="3"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>
